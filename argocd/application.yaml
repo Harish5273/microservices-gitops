@@ -8,8 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    # AWS CodeCommit Git Repository URL
-    repoURL: 'https://git-codecommit.us-east-1.amazonaws.com/v1/repos/microservices-gitops'
+    repoURL: 'https://github.com/Harish5273/microservices-gitops'
     targetRevision: main
     path: k8s
   destination:
